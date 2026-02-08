@@ -1,6 +1,5 @@
 import { PieChart, Pie, Cell, ResponsiveContainer, Legend, Tooltip, BarChart, Bar, XAxis, YAxis, CartesianGrid } from "recharts";
-import { Card } from "./ui/card";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "./ui/tabs";
+import { Card, Tabs, TabsContent, TabsList, TabsTrigger } from "./ui/layout";
 import { TrendingUp } from "lucide-react";
 
 interface Expense {

@@ -1,10 +1,7 @@
 import { useState } from "react";
 import { Plus } from "lucide-react";
-import { Button } from "./ui/button";
-import { Input } from "./ui/input";
-import { Label } from "./ui/label";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "./ui/select";
-import { Card } from "./ui/card";
+import { Button, Input, Label, Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "./ui/inputs";
+import { Card } from "./ui/layout";
 
 interface ExpenseFormProps {
   onAddExpense: (expense: { amount: number; category: string; description: string }) => void;

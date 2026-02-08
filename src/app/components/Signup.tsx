@@ -1,8 +1,7 @@
 import { useState } from "react";
 import { Wallet, Mail, Lock, User, Eye, EyeOff, ArrowLeft } from "lucide-react";
-import { Button } from "./ui/button";
-import { Input } from "./ui/input";
-import { Card } from "./ui/card";
+import { Button, Input } from "./ui/inputs";
+import { Card } from "./ui/layout";
 import { registerUser } from "../utils/authStorage";
 
 interface SignupProps {

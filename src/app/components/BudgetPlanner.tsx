@@ -1,8 +1,7 @@
 import { useState } from "react";
-import { Card } from "./ui/card";
-import { Input } from "./ui/input";
-import { Button } from "./ui/button";
-import { Progress } from "./ui/progress";
+import { Card } from "./ui/layout";
+import { Input, Button } from "./ui/inputs";
+import { Progress } from "./ui/feedback";
 import { Wallet, AlertTriangle, CheckCircle, Edit2 } from "lucide-react";
 
 interface Expense {

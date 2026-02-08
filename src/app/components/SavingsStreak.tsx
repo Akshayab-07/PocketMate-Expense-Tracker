@@ -1,4 +1,4 @@
-import { Card } from "./ui/card";
+import { Card } from "./ui/layout";
 import { Flame, Trophy, Calendar } from "lucide-react";
 
 interface Expense {

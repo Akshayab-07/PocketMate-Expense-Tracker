@@ -1,6 +1,6 @@
 import { Trash2, Calendar } from "lucide-react";
-import { Card } from "./ui/card";
-import { Button } from "./ui/button";
+import { Card } from "./ui/layout";
+import { Button } from "./ui/inputs";
 
 interface Expense {
   id: string;
